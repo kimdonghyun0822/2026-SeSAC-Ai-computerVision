@@ -1,6 +1,6 @@
 # Python Day 2 실습 정리 (2026.12.23)
 
-> 원본 노트북: [Python_Day2_실습.ipynb](./Python_Day2_실습.ipynb)
+> 원본 노트북: [Python_Day2_실습.ipynb](../practice/Python_Day2_실습.ipynb)
 > 주제: 자료형 · 사칙연산 · 연산자 우선순위 · 복합 대입 · 문자열 · 입력과 형 변환 · 인덱싱 · 슬라이싱 · 문자열 메서드
 
 ---
