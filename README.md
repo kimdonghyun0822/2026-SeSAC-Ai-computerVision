@@ -80,6 +80,7 @@
   - 자료형·제어문·함수·클래스, 예외 처리, Pandas, Streamlit 웹 앱
   - 📝 [Day 01. Python 기초 정리](./03_Python/assignment/1222_python_basic.md)
   - 📝 Day 02. 자료형·연산자·문자열: [실습](./03_Python/practice/Python_Day2_실습.ipynb) · [실습 정리](./03_Python/summary/1223_python_day2-summary.md) · [과제](./03_Python/assignment/Python_Day2_과제.ipynb)
+  - 📝 Day 03. 리스트·튜플·딕셔너리·집합: [실습](./03_Python/practice/Python_Day3_실습.ipynb) · [실습 정리](./03_Python/summary/1224_python_day3-summary.md) · [과제](./03_Python/assignment/Python_Day3_과제.ipynb)
 - 🗄️ **[SQL 기반 데이터 조회 및 분석](./04_SQL/)** | 2027.01.07 ~ 2027.01.13
   - 집계·JOIN·서브쿼리, 테이블 설계·CRUD, MySQL–Streamlit 연동
 - 📐 **[AI를 위한 기초수학·통계](./05_Math_Statistics/)** | 2027.01.14 ~ 2027.01.18
